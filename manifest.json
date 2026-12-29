@@ -1,9 +1,30 @@
 {
-  "version": "1.1.0",
-  "notes": "初始版本",
+  "version": "1.3.0",
+  "notes": "安裝與解除安裝偵測 Python/FFmpeg；預設保留工具，選擇性更新。FFmpeg 另存新版，更新後重啟會升級既有解除安裝器。",
   "files": {
-    "vconv_gui.py":    {"url": "https://raw.githubusercontent.com/julian1002/video-converter/main/vconv_gui.py"},
-    "vconv_core.py":   {"url": "https://raw.githubusercontent.com/julian1002/video-converter/main/vconv_core.py"},
-    "vconv_update.py": {"url": "https://raw.githubusercontent.com/julian1002/video-converter/main/vconv_update.py"}
+    "vconv_core.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_core.py",
+      "sha256": "1e400301504a4345f1520a1d5eaca39702d8087ef3049889a085630c1b540ca5"
+    },
+    "vconv_drop.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_drop.py",
+      "sha256": "b4f2f20f1caa6babfd0385e42e83fcc5fd270ac58cdce873689f6656ce32a348"
+    },
+    "vconv_gui.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_gui.py",
+      "sha256": "7d78dd8311a5742cfb539a77137dbf1c50b47134d909aaf8aecbfa67585ca1b2"
+    },
+    "vconv_lifecycle.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_lifecycle.py",
+      "sha256": "b0cde89976c80c5fdd5268b9978962d1bf8c64619f27bb34acba0fa6dac0a796"
+    },
+    "vconv_trim.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_trim.py",
+      "sha256": "a239ba1b57aca904e1c8b745d7231e5fba2a00b16d8b5d7d5e693a01dd8f8194"
+    },
+    "vconv_update.py": {
+      "url": "https://raw.githubusercontent.com/julian1002/video-converter/main/releases/v1.3.0/app/vconv_update.py",
+      "sha256": "164f6938bb36260d0935dd162df47b956746a3e88cc825fe38351969191327e2"
+    }
   }
 }
